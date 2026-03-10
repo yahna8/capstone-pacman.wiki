@@ -1,4 +1,4 @@
-
+# Alpha Sprint
 ## Carlos Alvarado
 Focused on the UI system including the main menu, settings screen, HUD (score, lives, pellets remaining, level), and all screen transition logic. Built the score manager which increments points by 10 per pellet and 50 per power pellet. Collaborated with Abigail to integrate the UI with the game state manager.
 ## Prachi Patel
